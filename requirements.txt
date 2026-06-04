@@ -1,0 +1,16 @@
+# Dataset generation
+anthropic>=0.25.0
+
+# Fine-tuning (Apple Silicon native — M1/M2/M3/M4 only)
+mlx>=0.18.0
+mlx-lm>=0.19.0
+
+# HuggingFace ecosystem
+transformers>=4.40.0
+huggingface_hub>=0.22.0
+datasets>=2.19.0
+
+# Utilities
+sentencepiece>=0.2.0
+accelerate>=0.34.0
+pyyaml>=6.0
